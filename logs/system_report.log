@@ -1,0 +1,35 @@
+SYSTEM INFORMATION
+=======================
+Current user
+shreya
+
+Current Directory:
+/home/shreya/linux-projects/project1-linux-lab/scripts
+
+System Uptime
+ 11:44:48 up 27 min,  1 user,  load average: 0.00, 0.00, 0.00
+
+memory usage
+               total        used        free      shared  buff/cache   available
+Mem:            3379         394        2673           1         452        2984
+Swap:              0           0           0
+
+disk usage
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              676M  1.1M  675M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   11G  3.7G  6.6G  36% /
+tmpfs                              1.7G     0  1.7G   0% /dev/shm
+efivarfs                           256K  5.0K  251K   2% /sys/firmware/efi/efivars
+tmpfs                              1.7G     0  1.7G   0% /tmp
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/sda2                          2.0G  223M  1.6G  13% /boot
+/dev/sda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              338M  8.0K  338M   1% /run/user/1000
+
+IP adrress
+10.0.2.15 fd17:625c:f037:2:a00:27ff:fe68:d2f 
+
+System Info Completed
